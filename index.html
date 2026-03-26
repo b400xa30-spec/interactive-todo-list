@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice - 1 | Interactive To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <h1>Practice - 1</h1>
+            <div class="logo">
+                <img src="https://pdp.uz/assets/images/logo.png" alt="PDP University Logo" onerror="this.src='https://via.placeholder.com/150x50?text=PDP+University'">
+                <span class="logo-text">PDP University</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="todo-container">
+            <h2>Interactive To-Do List</h2>
+            <div id="task-list" class="task-list">
+                <!-- Vazifalar shu yerda ko'rinadi -->
+            </div>
+            <button id="open-modal-btn" class="add-task-btn">Add Task</button>
+        </div>
+    </main>
+
+    <!-- Modal (Vazifa qo'shish oynasi) -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <h3>Add Task</h3>
+            <input type="text" id="task-title" placeholder="Task Title">
+            <textarea id="task-desc" placeholder="Task Description"></textarea>
+            <select id="task-status">
+                <option value="pending">Pending</option>
+                <option value="in progress">In Progress</option>
+                <option value="completed">Completed</option>
+            </select>
+            <button id="save-task-btn" class="save-btn">Save Task</button>
+            <button id="close-modal-btn" class="close-btn">Close</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
